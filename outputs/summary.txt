@@ -1,0 +1,5 @@
+Number of scenarios: 1000
+Number of modes used: 20
+Computed cover_tau: 4.121096771263062
+Domain: {'xmin': -200000.0, 'xmax': 200000.0, 'ymin': -200000.0, 'ymax': 200000.0, 'nx': 201, 'ny': 201}
+Correlation lengths: Lstrike=400000.0, Ldip=40000.0
